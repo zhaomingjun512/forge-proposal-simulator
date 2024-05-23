@@ -26,6 +26,8 @@ contract MultisigProposalIntegrationTest is Test {
         // Instantiate the MultisigProposal contract
         proposal = MultisigProposal(new MockMultisigProposal());
 
+        proposal.setPrimaryForkId(vm.createSelectFork("mainnet"));
+
         // Set the addresses contract
         proposal.setAddresses(addresses);
     }
